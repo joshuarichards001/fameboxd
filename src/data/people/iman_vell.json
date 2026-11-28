@@ -1,6 +1,8 @@
 {
-  "generatedAt": "2026-11-26T18:58:43.456Z",
+  "generatedAt": "2026-11-28T17:30:38.316Z",
   "entries": [
+    {"s":"one-sings-the-other-doesnt","d":"2026-11-27","r":5,"w":1,"l":1},
+    {"s":"bob-dylan-the-band-down-in-the-flood","d":"2026-11-26","r":null},
     {"s":"detour","d":"2026-11-25","r":5,"l":1},
     {"s":"the-wicker-man","d":"2026-11-24","r":5},
     {"s":"drugstore-cowboy","d":"2026-11-23","r":4.5,"l":1},
@@ -49,8 +51,6 @@
     {"s":"fist-of-fury","d":"2026-09-21","r":4,"l":1},
     {"s":"the-man-i-love-2026","d":"2026-09-20","r":null},
     {"s":"eklipse-2026","d":"2026-09-19","r":null,"l":1},
-    {"s":"elsinore","d":"2026-09-19","r":null,"l":1},
-    {"s":"half-2026","d":"2026-09-19","r":null,"l":1},
     {"s":"best-of-the-best-2026","d":"2026-09-18","r":null,"l":1},
     {"s":"toy-gun-bandit","d":"2026-09-17","r":4.5,"l":1},
     {"s":"look-back-2026","d":"2026-09-16","r":null,"l":1},
