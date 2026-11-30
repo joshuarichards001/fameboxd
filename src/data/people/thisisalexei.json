@@ -1,6 +1,8 @@
 {
-  "generatedAt": "2026-11-23T21:17:52.994Z",
+  "generatedAt": "2026-11-30T22:29:42.840Z",
   "entries": [
+    {"s":"the-fox-2025","d":"2026-11-26","r":4.5,"w":1,"l":1},
+    {"s":"the-further-mis-adventures-of-cliff-booth","d":"2026-11-26","r":null,"l":1},
     {"s":"tender-loving-care-2026","d":"2026-11-22","r":4,"l":1},
     {"s":"wild-horse-nine","d":"2026-11-20","r":3},
     {"s":"desperate-living","d":"2026-11-18","r":3.5},
@@ -49,7 +51,6 @@
     {"s":"hellraiser","d":"2026-10-18","r":4.5,"w":1,"l":1},
     {"s":"mindhunters","d":"2026-10-18","r":3},
     {"s":"soylent-green","d":"2026-10-17","r":4,"w":1,"l":1},
-    {"s":"the-haunting","d":"2026-10-17","r":4.5,"w":1},
     {"s":"la-bola-negra","d":"2026-10-16","r":4},
     {"s":"blue-heron","d":"2026-10-14","r":4,"l":1},
     {"s":"allen-2026","d":"2026-10-14","r":null},

@@ -1,6 +1,9 @@
 {
-  "generatedAt": "2026-11-29T17:47:09.173Z",
+  "generatedAt": "2026-11-30T22:29:42.721Z",
   "entries": [
+    {"s":"memory-jar","d":"2026-11-30","r":null,"l":1},
+    {"s":"lysistrata-2026","d":"2026-11-30","r":null,"l":1},
+    {"s":"gauze-2025","d":"2026-11-30","r":null,"l":1},
     {"s":"the-hunchback-soul-of-paris","d":"2026-11-29","r":null,"l":1},
     {"s":"all-of-a-sudden-2026","d":"2026-11-28","r":null},
     {"s":"behemoth-2026","d":"2026-11-27","r":null,"l":1},
@@ -48,7 +51,6 @@
     {"s":"the-apricot","d":"2026-11-17","r":null},
     {"s":"midday-meal","d":"2026-11-16","r":null,"l":1},
     {"s":"strawberries-2026","d":"2026-11-16","r":null,"l":1},
-    {"s":"shame-and-money","d":"2026-11-16","r":null,"l":1},
     {"s":"broken-vein","d":"2026-11-15","r":null,"l":1},
     {"s":"the-sentry","d":"2026-11-15","r":null,"l":1},
     {"s":"heartland-2026","d":"2026-11-14","r":null,"l":1},
