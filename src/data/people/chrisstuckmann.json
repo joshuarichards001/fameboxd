@@ -1,6 +1,8 @@
 {
-  "generatedAt": "2026-11-29T17:47:09.243Z",
+  "generatedAt": "2026-12-03T11:30:20.751Z",
   "entries": [
+    {"s":"club-kid","d":"2026-12-03","r":null,"l":1},
+    {"s":"city-hunter","d":"2026-12-02","r":null,"l":1},
     {"s":"50-first-dates","d":"2026-11-29","r":null,"w":1,"l":1},
     {"s":"twin-dragons","d":"2026-11-28","r":null,"l":1},
     {"s":"charlies-angels","d":"2026-11-27","r":null,"w":1,"l":1},
@@ -49,8 +51,6 @@
     {"s":"psycho-ii","d":"2026-10-24","r":null,"w":1,"l":1},
     {"s":"the-lair-of-the-white-worm","d":"2026-10-23","r":null},
     {"s":"wildwood-2026","d":"2026-10-22","r":5,"l":1},
-    {"s":"clayface","d":"2026-10-22","r":null,"l":1},
-    {"s":"the-incredible-hulk-1977","d":"2026-10-22","r":null,"w":1,"l":1},
     {"s":"underworld-2003","d":"2026-10-21","r":null,"w":1},
     {"s":"the-jacket","d":"2026-10-21","r":null,"w":1,"l":1},
     {"s":"awake","d":"2026-10-19","r":null,"w":1,"l":1},

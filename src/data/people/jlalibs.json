@@ -1,6 +1,9 @@
 {
-  "generatedAt": "2026-12-02T06:52:18.901Z",
+  "generatedAt": "2026-12-03T11:30:20.801Z",
   "entries": [
+    {"s":"passenger-57","d":"2026-12-02","r":3.5,"w":1,"l":1},
+    {"s":"the-great-outdoors","d":"2026-12-02","r":3},
+    {"s":"ghost-soldier","d":"2026-12-02","r":3},
     {"s":"jackass-best-and-last","d":"2026-12-01","r":4,"w":1},
     {"s":"blades-of-the-guardians","d":"2026-12-01","r":4},
     {"s":"sodom-and-gomorrah-the-last-seven-days","d":"2026-11-30","r":3},
@@ -48,9 +51,6 @@
     {"s":"miami-blues","d":"2026-11-09","r":4.5,"w":1,"l":1},
     {"s":"little-odessa","d":"2026-11-09","r":4,"w":1},
     {"s":"rider-on-the-rain","d":"2026-11-09","r":3},
-    {"s":"johnny-handsome","d":"2026-11-09","r":4,"w":1,"l":1},
-    {"s":"crime-wave","d":"2026-11-09","r":4},
-    {"s":"the-natural","d":"2026-11-09","r":3},
     {"s":"lionheart","d":"2026-11-08","r":3.5,"w":1,"l":1},
     {"s":"the-end-of-oak-street","d":"2026-11-08","r":4,"w":1},
     {"s":"21-jump-street","d":"2026-11-07","r":3.5,"w":1,"l":1},

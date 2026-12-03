@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-02T06:52:18.951Z",
+  "generatedAt": "2026-12-03T11:30:20.866Z",
   "entries": [
+    {"s":"christmas-catch","d":"2026-12-02","r":null,"l":1},
     {"s":"annie","d":"2026-12-01","r":4,"l":1},
     {"s":"blade-runner-2049","d":"2026-12-01","r":3.5},
     {"s":"a-night-in-flames","d":"2026-11-29","r":null,"l":1},
@@ -50,7 +51,6 @@
     {"s":"beavis-and-butt-head-do-america","d":"2026-08-27","r":null},
     {"s":"spirited-away","d":"2026-08-22","r":4,"l":1},
     {"s":"marty-supreme","d":"2026-08-22","r":4,"l":1},
-    {"s":"ride-along-2","d":"2026-08-22","r":null},
     {"s":"a-league-of-their-own","d":"2026-08-21","r":4,"w":1,"l":1},
     {"s":"running-scared","d":"2026-08-18","r":5,"l":1},
     {"s":"meet-the-parents","d":"2026-08-14","r":4},
