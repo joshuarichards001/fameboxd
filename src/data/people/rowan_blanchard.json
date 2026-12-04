@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-02T06:52:18.955Z",
+  "generatedAt": "2026-12-04T17:55:23.677Z",
   "entries": [
+    {"s":"notorious","d":"2026-12-03","r":null,"l":1},
     {"s":"may-december","d":"2026-12-01","r":null,"w":1},
     {"s":"star-80","d":"2026-11-22","r":null,"l":1},
     {"s":"twin-peaks-the-return","d":"2026-11-19","r":5},
@@ -50,7 +51,6 @@
     {"s":"palindromes","d":"2026-07-03","r":5},
     {"s":"cusp","d":"2026-07-01","r":null,"l":1},
     {"s":"paradise-hope","d":"2026-06-28","r":4,"l":1},
-    {"s":"maddies-secret","d":"2026-06-28","r":4,"w":1,"l":1},
     {"s":"the-anniversary-party","d":"2026-06-27","r":null,"l":1},
     {"s":"the-third-man","d":"2026-06-22","r":null,"l":1},
     {"s":"amores-perros","d":"2026-06-21","r":null,"l":1},

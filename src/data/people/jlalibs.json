@@ -1,6 +1,10 @@
 {
-  "generatedAt": "2026-12-03T11:30:20.801Z",
+  "generatedAt": "2026-12-04T17:55:23.612Z",
   "entries": [
+    {"s":"wild-at-heart","d":"2026-12-03","r":5,"w":1,"l":1},
+    {"s":"violent-night-2","d":"2026-12-03","r":2},
+    {"s":"welcome-ii-the-terrordome","d":"2026-12-03","r":4},
+    {"s":"roaring-fire","d":"2026-12-03","r":3.5},
     {"s":"passenger-57","d":"2026-12-02","r":3.5,"w":1,"l":1},
     {"s":"the-great-outdoors","d":"2026-12-02","r":3},
     {"s":"ghost-soldier","d":"2026-12-02","r":3},
@@ -47,7 +51,6 @@
     {"s":"victims-of-sin","d":"2026-11-11","r":4},
     {"s":"above-the-law","d":"2026-11-10","r":3.5,"w":1,"l":1},
     {"s":"sexy-beast","d":"2026-11-10","r":4,"w":1,"l":1},
-    {"s":"the-name-of-the-rose","d":"2026-11-10","r":4},
     {"s":"miami-blues","d":"2026-11-09","r":4.5,"w":1,"l":1},
     {"s":"little-odessa","d":"2026-11-09","r":4,"w":1},
     {"s":"rider-on-the-rain","d":"2026-11-09","r":3},

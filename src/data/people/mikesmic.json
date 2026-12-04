@@ -1,6 +1,8 @@
 {
-  "generatedAt": "2026-12-02T06:52:18.942Z",
+  "generatedAt": "2026-12-04T17:55:23.661Z",
   "entries": [
+    {"s":"carol-2015","d":"2026-12-04","r":5,"l":1},
+    {"s":"doctor-strange-2016","d":"2026-12-04","r":3.5,"w":1,"l":1},
     {"s":"captain-america-civil-war","d":"2026-12-01","r":3},
     {"s":"the-further-mis-adventures-of-cliff-booth","d":"2026-11-29","r":null},
     {"s":"megamind","d":"2026-11-26","r":null,"w":1,"l":1},
