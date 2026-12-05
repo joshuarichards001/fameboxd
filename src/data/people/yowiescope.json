@@ -1,6 +1,10 @@
 {
-  "generatedAt": "2026-12-02T06:52:18.988Z",
+  "generatedAt": "2026-12-05T17:56:28.396Z",
   "entries": [
+    {"s":"laura","d":"2026-12-04","r":null,"l":1},
+    {"s":"stiv","d":"2026-12-04","r":null},
+    {"s":"caught-between-worlds","d":"2026-12-04","r":null,"l":1},
+    {"s":"brian-wilson-songwriter-1962-1969","d":"2026-12-04","r":null,"l":1},
     {"s":"the-hunger-games-mockingjay-part-2","d":"2026-12-01","r":null,"w":1},
     {"s":"the-hunger-games-mockingjay-part-1","d":"2026-12-01","r":null,"w":1},
     {"s":"another-day-in-paradise","d":"2026-11-29","r":null},
@@ -47,7 +51,6 @@
     {"s":"lakeview-terrace","d":"2026-10-05","r":5,"l":1},
     {"s":"cameron-winter-at-carnegie-hall","d":"2026-10-02","r":null},
     {"s":"day-night-day-night","d":"2026-09-27","r":null,"l":1},
-    {"s":"girlfriends-1978","d":"2026-09-27","r":5,"l":1},
     {"s":"may-december","d":"2026-09-26","r":null,"l":1},
     {"s":"tokyo-melody-a-film-about-ryuichi-sakamoto","d":"2026-09-26","r":null,"l":1},
     {"s":"corpse-bride","d":"2026-09-24","r":null,"w":1},

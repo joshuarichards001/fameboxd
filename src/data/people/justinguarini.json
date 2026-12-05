@@ -1,6 +1,9 @@
 {
-  "generatedAt": "2026-11-29T17:47:09.301Z",
+  "generatedAt": "2026-12-05T17:56:28.328Z",
   "entries": [
+    {"s":"shampoo","d":"2026-12-05","r":4.5},
+    {"s":"paddington-in-peru","d":"2026-12-05","r":4},
+    {"s":"tuner","d":"2026-12-05","r":4.5},
     {"s":"midnight-cowboy","d":"2026-11-29","r":5},
     {"s":"clashing-through-the-snow","d":"2026-11-23","r":5},
     {"s":"a-league-of-their-own","d":"2026-10-13","r":5},
@@ -48,8 +51,6 @@
     {"s":"the-butterfly-effect","d":"2026-01-04","r":4},
     {"s":"megadoc","d":"2026-01-03","r":5},
     {"s":"the-virgin-suicides","d":"2026-01-01","r":4},
-    {"s":"alice-doesnt-live-here-anymore","d":"2026-01-01","r":4},
-    {"s":"before-the-devil-knows-youre-dead","d":"2026-01-01","r":4},
     {"s":"eternity-2025-1","d":"2025-12-29","r":5},
     {"s":"meth-storm","d":"2025-12-28","r":5},
     {"s":"one-battle-after-another","d":"2025-12-27","r":5},

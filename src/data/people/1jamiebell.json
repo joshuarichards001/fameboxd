@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-02T06:52:18.796Z",
+  "generatedAt": "2026-12-05T17:56:28.217Z",
   "entries": [
+    {"s":"artificial-2026","d":"2026-12-05","r":null},
     {"s":"club-kid","d":"2026-12-01","r":null},
     {"s":"paper-tiger-2026","d":"2026-11-25","r":null},
     {"s":"robert-richardson-the-white-devil","d":"2026-11-17","r":null},
@@ -50,7 +51,6 @@
     {"s":"no-sudden-move","d":"2026-05-10","r":null},
     {"s":"the-godfather-part-iii","d":"2026-05-09","r":null},
     {"s":"the-long-good-friday","d":"2026-04-27","r":null},
-    {"s":"the-roaring-twenties","d":"2026-04-27","r":null},
     {"s":"killing-them-softly","d":"2026-04-26","r":null,"w":1},
     {"s":"the-death-of-stalin","d":"2026-04-24","r":null,"w":1,"l":1},
     {"s":"peaky-blinders-the-immortal-man","d":"2026-04-14","r":null},

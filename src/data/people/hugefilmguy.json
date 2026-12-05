@@ -1,6 +1,8 @@
 {
-  "generatedAt": "2026-12-04T17:55:23.600Z",
+  "generatedAt": "2026-12-05T17:56:28.290Z",
   "entries": [
+    {"s":"the-deer-hunter","d":"2026-12-04","r":4.5},
+    {"s":"marty-supreme","d":"2026-12-04","r":3.5,"w":1},
     {"s":"trainspotting","d":"2026-12-04","r":4.5},
     {"s":"club-kid","d":"2026-11-23","r":4.5},
     {"s":"hope-2026","d":"2026-11-12","r":3},
@@ -49,7 +51,6 @@
     {"s":"sinners-2025","d":"2026-03-16","r":4,"w":1},
     {"s":"la-haine","d":"2026-03-16","r":5,"w":1},
     {"s":"the-lord-of-the-rings-the-two-towers","d":"2026-03-14","r":5,"w":1},
-    {"s":"the-lord-of-the-rings-the-fellowship-of-the-ring","d":"2026-03-14","r":5},
     {"s":"sirat-2025","d":"2026-03-10","r":3.5},
     {"s":"oceans-eleven-2001","d":"2026-03-07","r":5},
     {"s":"keeper-2025","d":"2026-03-06","r":1.5},
