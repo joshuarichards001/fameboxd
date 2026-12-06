@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-05T17:56:28.260Z",
+  "generatedAt": "2026-12-06T17:50:57.733Z",
   "entries": [
+    {"s":"batman-returns","d":"2026-12-05","r":null,"w":1,"l":1},
     {"s":"ray-gunn","d":"2026-12-04","r":null,"l":1},
     {"s":"the-debut-2026","d":"2026-12-04","r":null,"l":1},
     {"s":"club-kid","d":"2026-12-03","r":null,"l":1},
@@ -50,7 +51,6 @@
     {"s":"my-soul-to-take","d":"2026-10-26","r":null,"w":1},
     {"s":"dark-night-of-the-scarecrow","d":"2026-10-25","r":null,"l":1},
     {"s":"hellboy","d":"2026-10-24","r":null,"w":1,"l":1},
-    {"s":"psycho-ii","d":"2026-10-24","r":null,"w":1,"l":1},
     {"s":"the-lair-of-the-white-worm","d":"2026-10-23","r":null},
     {"s":"wildwood-2026","d":"2026-10-22","r":5,"l":1},
     {"s":"underworld-2003","d":"2026-10-21","r":null,"w":1},
