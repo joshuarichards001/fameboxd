@@ -1,6 +1,8 @@
 {
-  "generatedAt": "2026-12-07T22:49:37.917Z",
+  "generatedAt": "2026-12-08T21:20:28.382Z",
   "entries": [
+    {"s":"the-child-2026","d":"2026-12-08","r":null},
+    {"s":"artificial-2026","d":"2026-12-08","r":null,"l":1},
     {"s":"josephine-2026","d":"2026-12-07","r":null,"l":1},
     {"s":"vitoria-2025","d":"2026-12-07","r":null,"l":1},
     {"s":"the-paper-sky","d":"2026-12-06","r":null,"l":1},
@@ -49,8 +51,6 @@
     {"s":"tender-loving-care-2026","d":"2026-11-25","r":null,"l":1},
     {"s":"wicker","d":"2026-11-25","r":null,"l":1},
     {"s":"godzilla-minus-zero","d":"2026-11-23","r":null,"l":1},
-    {"s":"remains-2024","d":"2026-11-23","r":null,"l":1},
-    {"s":"i-play-rocky","d":"2026-11-23","r":null,"l":1},
     {"s":"paper-tiger-2026","d":"2026-11-22","r":null,"l":1},
     {"s":"murder-in-galicia","d":"2026-11-22","r":null},
     {"s":"carolina-caroline","d":"2026-11-21","r":null,"l":1},

@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-06T17:50:57.816Z",
+  "generatedAt": "2026-12-08T21:20:28.449Z",
   "entries": [
+    {"s":"wild-at-heart","d":"2026-12-07","r":5,"w":1},
     {"s":"labyrinth","d":"2026-12-05","r":null,"l":1},
     {"s":"less-than-zero","d":"2026-12-04","r":3.5},
     {"s":"the-cannonball-run","d":"2026-12-04","r":null,"l":1},
@@ -50,7 +51,6 @@
     {"s":"spider-man-brand-new-day","d":"2026-07-31","r":null,"l":1},
     {"s":"the-persian-version","d":"2026-07-29","r":null,"l":1},
     {"s":"the-doors","d":"2026-07-21","r":3.5,"l":1},
-    {"s":"cure","d":"2026-07-21","r":4},
     {"s":"bad-taste","d":"2026-07-18","r":null,"l":1},
     {"s":"the-odyssey-2026","d":"2026-07-17","r":4},
     {"s":"evil-dead-burn","d":"2026-07-13","r":1},
