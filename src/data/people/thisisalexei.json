@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-08T21:20:28.475Z",
+  "generatedAt": "2026-12-10T00:02:21.337Z",
   "entries": [
+    {"s":"river-of-grass","d":"2026-12-09","r":4.5,"w":1},
     {"s":"the-fence-2025-1","d":"2026-12-07","r":null,"w":1,"l":1},
     {"s":"trouble-every-day","d":"2026-12-04","r":4.5,"w":1,"l":1},
     {"s":"the-further-mis-adventures-of-cliff-booth","d":"2026-12-03","r":3.5,"w":1,"l":1},
@@ -49,7 +50,6 @@
     {"s":"real-life","d":"2026-10-21","r":4.5,"l":1},
     {"s":"clayface","d":"2026-10-20","r":3},
     {"s":"hellraiser-bloodline","d":"2026-10-20","r":2.5},
-    {"s":"clayface","d":"2026-10-20","r":null},
     {"s":"hellraiser-iii-hell-on-earth","d":"2026-10-19","r":3,"l":1},
     {"s":"hellbound-hellraiser-ii","d":"2026-10-18","r":4},
     {"s":"soylent-green","d":"2026-10-17","r":4,"w":1,"l":1},
