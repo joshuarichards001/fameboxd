@@ -1,6 +1,9 @@
 {
-  "generatedAt": "2026-12-10T00:02:21.270Z",
+  "generatedAt": "2026-12-11T02:35:07.844Z",
   "entries": [
+    {"s":"rex-a-dinosaurs-story","d":"2026-12-10","r":4,"w":1},
+    {"s":"the-hedonist-2025","d":"2026-12-10","r":4},
+    {"s":"the-grey","d":"2026-12-09","r":3,"w":1},
     {"s":"ghost-eyes","d":"2026-12-09","r":3.5,"w":1},
     {"s":"queens-of-the-dead","d":"2026-12-09","r":3.5},
     {"s":"daylight","d":"2026-12-08","r":3,"w":1},
@@ -48,9 +51,6 @@
     {"s":"draculas-angel","d":"2026-11-16","r":null},
     {"s":"the-devils-bath","d":"2026-11-16","r":3.5},
     {"s":"carolina-caroline","d":"2026-11-14","r":4,"w":1},
-    {"s":"the-corruptor","d":"2026-11-14","r":3.5,"w":1},
-    {"s":"cutters-way","d":"2026-11-14","r":4.5,"w":1,"l":1},
-    {"s":"victorian-psycho","d":"2026-11-14","r":3},
     {"s":"one-last-shot-2026-1","d":"2026-11-13","r":3.5},
     {"s":"popeye","d":"2026-11-13","r":5,"w":1},
     {"s":"evil-under-the-sun","d":"2026-11-13","r":3},
