@@ -1,7 +1,10 @@
 {
-  "generatedAt": "2026-12-11T02:35:07.820Z",
+  "generatedAt": "2026-12-12T02:25:58.272Z",
   "entries": [
-    {"s":"remake-2025","d":"2026-12-10","r":null},
+    {"s":"rose-2026","d":"2026-12-11","r":null},
+    {"s":"the-debut-2026","d":"2026-12-11","r":null,"l":1},
+    {"s":"thor-love-and-thunder","d":"2026-12-11","r":null},
+    {"s":"remake-2025","d":"2026-12-10","r":null,"l":1},
     {"s":"shermans-march","d":"2026-12-09","r":null,"l":1},
     {"s":"mouse-2026","d":"2026-12-09","r":null,"l":1},
     {"s":"die-hard","d":"2026-12-08","r":5,"w":1,"l":1},
