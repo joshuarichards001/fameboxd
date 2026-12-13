@@ -1,6 +1,9 @@
 {
-  "generatedAt": "2026-12-10T00:02:21.331Z",
+  "generatedAt": "2026-12-13T01:08:23.342Z",
   "entries": [
+    {"s":"wicker","d":"2026-12-11","r":4,"l":1},
+    {"s":"holiday-affair","d":"2026-12-10","r":3.5,"l":1},
+    {"s":"the-cat-o-nine-tails","d":"2026-12-09","r":3.5,"w":1,"l":1},
     {"s":"paper-tiger-2026","d":"2026-12-07","r":3.5,"l":1},
     {"s":"the-further-mis-adventures-of-cliff-booth","d":"2026-12-05","r":4,"l":1},
     {"s":"club-kid","d":"2026-12-05","r":4,"l":1},
@@ -47,9 +50,6 @@
     {"s":"the-princess-bride","d":"2026-10-09","r":5,"w":1,"l":1},
     {"s":"trick-r-treat","d":"2026-10-09","r":4,"w":1,"l":1},
     {"s":"labyrinth","d":"2026-10-09","r":4,"w":1,"l":1},
-    {"s":"jennifers-body","d":"2026-10-09","r":3.5,"w":1,"l":1},
-    {"s":"scream","d":"2026-10-09","r":4.5,"w":1,"l":1},
-    {"s":"the-raven-1963","d":"2026-10-09","r":3.5,"w":1,"l":1},
     {"s":"whalefall","d":"2026-09-03","r":4,"l":1},
     {"s":"coyote-vs-acme","d":"2026-09-01","r":4,"l":1},
     {"s":"42nd-street-memories-the-rise-and-fall-of-americas-most-notorious-street","d":"2026-08-30","r":3.5,"l":1},

@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-10T00:02:21.218Z",
+  "generatedAt": "2026-12-13T01:08:23.216Z",
   "entries": [
+    {"s":"star-wars-the-force-awakens","d":"2026-12-11","r":null},
     {"s":"club-kid","d":"2026-12-09","r":null},
     {"s":"la-bola-negra","d":"2026-12-07","r":null},
     {"s":"behemoth-2026","d":"2026-12-06","r":null},
@@ -50,7 +51,6 @@
     {"s":"red-river-range","d":"2026-10-22","r":null},
     {"s":"buddy-2026","d":"2026-10-21","r":null},
     {"s":"a-nightmare-on-elm-street","d":"2026-10-20","r":null},
-    {"s":"you-can-see-everything","d":"2026-10-20","r":null},
     {"s":"spider-man-brand-new-day","d":"2026-10-19","r":null},
     {"s":"a-place-in-the-sun","d":"2026-10-18","r":null},
     {"s":"whalefall","d":"2026-10-12","r":null,"w":1},
