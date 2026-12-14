@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-13T01:08:23.224Z",
+  "generatedAt": "2026-12-14T00:51:16.992Z",
   "entries": [
+    {"s":"the-debut-2026","d":"2026-12-12","r":null},
     {"s":"santa-claus-is-comin-to-town","d":"2026-12-11","r":null},
     {"s":"8-half","d":"2026-12-10","r":2,"w":1},
     {"s":"cheyenne-autumn","d":"2026-12-09","r":null},
@@ -50,7 +51,6 @@
     {"s":"the-devil-wears-prada","d":"2026-10-27","r":null},
     {"s":"fitzcarraldo","d":"2026-10-26","r":null},
     {"s":"the-magnificent-seven-2016","d":"2026-10-25","r":null},
-    {"s":"babar-the-movie","d":"2026-10-25","r":null},
     {"s":"star-trek-iv-the-voyage-home","d":"2026-10-23","r":3.5,"w":1},
     {"s":"star-trek-iii-the-search-for-spock","d":"2026-10-22","r":null},
     {"s":"star-trek-ii-the-wrath-of-khan","d":"2026-10-21","r":null},
