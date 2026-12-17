@@ -17,13 +17,13 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { posterBase, readFilms, writeFilms } from "./films-file.mjs";
+import { getText as get } from "./http.mjs";
 import { readPeopleFiles, writePerson } from "./people-files.mjs";
 
 const PEOPLE_PATH = fileURLToPath(
 	new URL("../src/data/people.json", import.meta.url),
 );
 
-const UA = "fameboxd/1.0 (+https://fameboxd.com)";
 const CONCURRENCY = 4;
 
 const decode = (s) =>
@@ -100,12 +100,6 @@ export function unpackActivity(file, films) {
 		});
 	}
 	return out;
-}
-
-async function get(url) {
-	const res = await fetch(url, { headers: { "user-agent": UA } });
-	if (!res.ok) throw new Error(`${res.status} ${url}`);
-	return res.text();
 }
 
 // Every diary entry in the feed, in feed order (most recently *logged* first).

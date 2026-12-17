@@ -160,7 +160,12 @@ watched date, rating). It is **committed, not fetched at build time** —
 `scripts/fetch-activity.mjs` refreshes it from the public RSS feed
 `letterboxd.com/<username>/rss/` (one request per person; the script also
 reformats `people.json` with `JSON.stringify`). A daily GitHub Action
-(`.github/workflows/refresh-activity.yml`) reruns it and commits the diff. The
+(`.github/workflows/refresh-activity.yml`) reruns it and commits the diff. Its
+three fetch steps are independent and `continue-on-error`: whatever succeeded
+is still committed, and a final step turns the run red when any of them failed —
+never let one blocked page (the followers page has 403'd from Actions runners)
+cost a day's diary entries. All fetch scripts share `scripts/http.mjs`, which
+retries timeouts, 429 and 5xx with backoff and fails fast on anything else. The
 script degrades gracefully: per-person failures keep the previous (stale)
 `lastWatched`, and it refuses to write only if every fetch fails.
 `astro.config.mjs` sets each sitemap URL's `<lastmod>` from the diary files —

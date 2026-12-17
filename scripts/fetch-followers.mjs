@@ -10,19 +10,13 @@
 
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
+import { getText as get } from "./http.mjs";
 
 const PEOPLE_PATH = fileURLToPath(
 	new URL("../src/data/people.json", import.meta.url),
 );
 
-const UA = "fameboxd/1.0 (+https://fameboxd.com)";
 const CONCURRENCY = 4;
-
-async function get(url) {
-	const res = await fetch(url, { headers: { "user-agent": UA } });
-	if (!res.ok) throw new Error(`${res.status} ${url}`);
-	return res.text();
-}
 
 // <a href="/<username>/followers/" class="tooltip" title="493,432&nbsp;people">
 // The tooltip is omitted when nobody follows them.
