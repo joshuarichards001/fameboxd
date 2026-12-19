@@ -8,9 +8,15 @@ on:
 permissions:
   contents: write
 
+# A manual run while the scheduled one is going would race it to the push.
+concurrency:
+  group: refresh-letterboxd
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -18,16 +24,29 @@ jobs:
         with:
           node-version: 22
 
+      # The three fetches are independent and each writes only on success, so
+      # one failing (Letterboxd blocking a page, an outage) must not throw away
+      # what the others fetched. Each is allowed to fail; whatever succeeded is
+      # committed, and the last step turns the run red afterwards.
       - name: Fetch most recent watches
+        id: activity
+        continue-on-error: true
+        timeout-minutes: 10
         run: node scripts/fetch-activity.mjs
 
       # Historical diary backfill leaves many missing posters; bound the daily
       # requests while the catalogue fills incrementally.
       - name: Fetch posters for new films
+        id: posters
+        continue-on-error: true
+        timeout-minutes: 10
         run: node scripts/fetch-posters.mjs --limit=100
 
       # Both counts are on the card, so they refresh together on one commit.
       - name: Fetch follower counts
+        id: followers
+        continue-on-error: true
+        timeout-minutes: 10
         run: node scripts/fetch-followers.mjs
 
       - name: Commit if changed
@@ -41,9 +60,30 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git commit -m "Refresh Letterboxd activity and follower data"
-          git push
+          # A push to master during the run would reject ours; rebase onto it
+          # (the bot only touches data files) and try again.
+          for attempt in 1 2 3 4; do
+            git push && break
+            [ "$attempt" = 4 ] && exit 1
+            sleep $((attempt * 5))
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+          done
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
       - name: Tell IndexNow the pages changed
+        id: indexnow
         if: steps.commit.outputs.changed == 'true'
+        continue-on-error: true
         run: node scripts/submit-indexnow.mjs
+
+      # The data above is already committed; this only makes a partial run
+      # visible instead of letting it pass as green.
+      - name: Report failed steps
+        if: >-
+          steps.activity.outcome == 'failure' ||
+          steps.posters.outcome == 'failure' ||
+          steps.followers.outcome == 'failure' ||
+          steps.indexnow.outcome == 'failure'
+        run: |
+          echo "::error::Partial refresh — activity: ${{ steps.activity.outcome }}, posters: ${{ steps.posters.outcome }}, followers: ${{ steps.followers.outcome }}, indexnow: ${{ steps.indexnow.outcome }}"
+          exit 1

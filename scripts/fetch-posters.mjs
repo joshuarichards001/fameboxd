@@ -22,9 +22,9 @@
 // and nothing is ever overwritten, so a poster only gets fetched once.
 
 import { posterBase, readFilms, writeFilms } from "./films-file.mjs";
+import { getText } from "./http.mjs";
 import { readPeopleFiles } from "./people-files.mjs";
 
-const UA = "fameboxd/1.0 (+https://fameboxd.com)";
 const CONCURRENCY = 4;
 // The first pass over an empty catalogue is thousands of films and takes
 // minutes, so it checkpoints rather than writing once at the end: an
@@ -111,11 +111,9 @@ async function main() {
 	async function worker() {
 		for (let slug = queue.shift(); slug; slug = queue.shift()) {
 			try {
-				const res = await fetch(`https://letterboxd.com/film/${slug}/`, {
-					headers: { "user-agent": UA },
-				});
-				if (!res.ok) throw new Error(`${res.status}`);
-				const poster = posterFromPage(await res.text());
+				const poster = posterFromPage(
+					await getText(`https://letterboxd.com/film/${slug}/`),
+				);
 				if (poster) {
 					films[slug][3] = poster;
 					filled++;
