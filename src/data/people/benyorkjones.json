@@ -1,6 +1,9 @@
 {
-  "generatedAt": "2026-12-14T00:51:16.985Z",
+  "generatedAt": "2026-12-20T15:14:01.227Z",
   "entries": [
+    {"s":"artificial-2026","d":"2026-12-18","r":null},
+    {"s":"the-further-mis-adventures-of-cliff-booth","d":"2026-12-17","r":null},
+    {"s":"the-debut-2026","d":"2026-12-16","r":null,"l":1},
     {"s":"mary-poppins","d":"2026-12-13","r":5,"w":1,"l":1},
     {"s":"peter-pan-2003","d":"2026-12-13","r":null,"w":1,"l":1},
     {"s":"dracula","d":"2026-12-13","r":null,"w":1},
@@ -8,7 +11,6 @@
     {"s":"santa-claus-the-movie","d":"2026-12-07","r":null,"w":1,"l":1},
     {"s":"wild-horse-nine","d":"2026-12-02","r":null,"l":1},
     {"s":"the-polar-express","d":"2026-11-28","r":null},
-    {"s":"hexed-2026","d":"2026-11-28","r":null},
     {"s":"digger-2026","d":"2026-11-25","r":null,"l":1},
     {"s":"les-miserables-2012","d":"2026-11-22","r":null,"w":1,"l":1},
     {"s":"mary-beth-barone-galaxy-brain","d":"2026-11-22","r":null},

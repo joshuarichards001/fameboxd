@@ -1,6 +1,10 @@
 {
-  "generatedAt": "2026-12-14T00:51:17.057Z",
+  "generatedAt": "2026-12-20T15:14:01.328Z",
   "entries": [
+    {"s":"charlie-wilsons-war","d":"2026-12-19","r":null},
+    {"s":"local-hero","d":"2026-12-17","r":null,"l":1},
+    {"s":"a-most-wanted-man","d":"2026-12-16","r":null},
+    {"s":"the-thin-man","d":"2026-12-15","r":null,"w":1,"l":1},
     {"s":"remember-the-night","d":"2026-12-13","r":null,"w":1,"l":1},
     {"s":"the-name-of-the-rose","d":"2026-12-12","r":null},
     {"s":"santa-claus-is-comin-to-town","d":"2026-12-12","r":null,"w":1},

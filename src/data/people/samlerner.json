@@ -1,7 +1,11 @@
 {
-  "generatedAt": "2026-12-12T02:25:58.338Z",
+  "generatedAt": "2026-12-20T15:14:01.348Z",
   "entries": [
-    {"s":"arrival-2016","d":"2026-12-11","r":null,"w":1,"l":1},
+    {"s":"the-aviator","d":"2026-12-16","r":null,"l":1},
+    {"s":"twins","d":"2026-12-13","r":null,"l":1},
+    {"s":"the-king-of-comedy","d":"2026-12-12","r":5,"w":1,"l":1},
+    {"s":"taxi-driver","d":"2026-12-12","r":null,"w":1,"l":1},
+    {"s":"arrival-2016","d":"2026-12-11","r":null,"w":1},
     {"s":"the-invite-2026","d":"2026-12-07","r":null,"w":1},
     {"s":"the-killer-2023","d":"2026-12-05","r":null,"w":1,"l":1},
     {"s":"the-philadelphia-story","d":"2026-12-02","r":null},

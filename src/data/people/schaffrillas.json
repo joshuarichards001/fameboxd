@@ -1,6 +1,9 @@
 {
-  "generatedAt": "2026-12-14T00:51:17.070Z",
+  "generatedAt": "2026-12-20T15:14:01.350Z",
   "entries": [
+    {"s":"avengers-doomsday","d":"2026-12-16","r":1},
+    {"s":"neon-genesis-evangelion-the-end-of-evangelion","d":"2026-12-16","r":null,"w":1},
+    {"s":"dune-part-three","d":"2026-12-15","r":3.5},
     {"s":"hot-girl-winter","d":"2026-12-12","r":1.5},
     {"s":"i-play-rocky","d":"2026-12-11","r":3},
     {"s":"its-a-wonderful-life","d":"2026-12-07","r":4.5,"w":1},

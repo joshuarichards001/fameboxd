@@ -1,6 +1,9 @@
 {
-  "generatedAt": "2026-12-12T02:25:58.222Z",
+  "generatedAt": "2026-12-20T15:14:01.217Z",
   "entries": [
+    {"s":"follow-that-bird","d":"2026-12-19","r":null,"w":1,"l":1},
+    {"s":"rudolph-the-red-nosed-reindeer","d":"2026-12-18","r":null,"w":1,"l":1},
+    {"s":"some-butterflies","d":"2026-12-16","r":null,"l":1},
     {"s":"jack-of-spades-1","d":"2026-12-11","r":null,"l":1},
     {"s":"crash-land","d":"2026-12-09","r":null},
     {"s":"comet-in-moominland","d":"2026-12-04","r":null,"l":1},
