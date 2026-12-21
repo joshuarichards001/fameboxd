@@ -1,6 +1,8 @@
 {
-  "generatedAt": "2026-12-20T15:14:01.363Z",
+  "generatedAt": "2026-12-21T18:54:37.154Z",
   "entries": [
+    {"s":"the-shop-around-the-corner","d":"2026-12-19","r":4,"w":1,"l":1},
+    {"s":"the-shop-around-the-corner","d":"2026-12-19","r":4,"w":1,"l":1},
     {"s":"whalefall","d":"2026-12-19","r":4,"w":1,"l":1},
     {"s":"deck-the-halls","d":"2026-12-19","r":null},
     {"s":"scrooged","d":"2026-12-18","r":4,"w":1,"l":1},
@@ -8,8 +10,6 @@
     {"s":"artificial-2026","d":"2026-12-15","r":3.5,"l":1},
     {"s":"digger-2026","d":"2026-12-14","r":4,"w":1,"l":1},
     {"s":"the-debut-2026","d":"2026-12-12","r":4,"l":1},
-    {"s":"wicker","d":"2026-12-11","r":4,"l":1},
-    {"s":"holiday-affair","d":"2026-12-10","r":3.5,"l":1},
     {"s":"the-cat-o-nine-tails","d":"2026-12-09","r":3.5,"w":1,"l":1},
     {"s":"paper-tiger-2026","d":"2026-12-07","r":3.5,"l":1},
     {"s":"the-further-mis-adventures-of-cliff-booth","d":"2026-12-05","r":4,"l":1},

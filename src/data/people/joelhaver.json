@@ -1,6 +1,9 @@
 {
-  "generatedAt": "2026-12-20T15:14:01.300Z",
+  "generatedAt": "2026-12-21T18:54:37.083Z",
   "entries": [
+    {"s":"nowhere","d":"2026-12-21","r":3.5,"l":1},
+    {"s":"holiday-affair","d":"2026-12-20","r":4.5,"l":1},
+    {"s":"the-exorcist","d":"2026-12-20","r":3.5,"l":1},
     {"s":"thunderbolt-and-lightfoot","d":"2026-12-19","r":5,"l":1},
     {"s":"do-the-right-thing","d":"2026-12-17","r":4.5,"w":1,"l":1},
     {"s":"songs-from-the-second-floor","d":"2026-12-15","r":4,"l":1},

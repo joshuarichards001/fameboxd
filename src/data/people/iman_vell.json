@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-20T15:14:01.277Z",
+  "generatedAt": "2026-12-21T18:54:37.036Z",
   "entries": [
+    {"s":"batman-returns","d":"2026-12-20","r":4.5,"l":1},
     {"s":"roman-holiday","d":"2026-12-18","r":5,"l":1},
     {"s":"nirvanna-the-band-the-show-the-movie","d":"2026-12-15","r":5,"w":1,"l":1},
     {"s":"the-muppet-christmas-carol","d":"2026-12-13","r":5,"l":1},
@@ -10,7 +11,6 @@
     {"s":"in-a-holidaze","d":"2026-12-08","r":null},
     {"s":"past-lives","d":"2026-12-08","r":5,"w":1,"l":1},
     {"s":"singin-in-the-rain","d":"2026-12-06","r":5,"w":1,"l":1},
-    {"s":"the-housemaid-2025","d":"2026-12-06","r":null},
     {"s":"seconds","d":"2026-12-04","r":4.5,"l":1},
     {"s":"wildwood-2026","d":"2026-12-02","r":5,"l":1},
     {"s":"avalanche","d":"2026-11-29","r":null},
