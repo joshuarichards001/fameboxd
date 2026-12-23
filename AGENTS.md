@@ -194,8 +194,11 @@ reads, once per build. The
 Letterboxd film slug (`the-odyssey-2026`) is the join key between a person and
 a film, and `validateActivity` gates the file at build time. The feed only
 returns the ~50 most recently logged entries, so each run merges rather than
-overwrites: fresh entries replace everything inside the feed's watched-date
-range (so deletions propagate) and older entries are kept without a cap.
+overwrites: fresh entries are added or replace their match on film and date,
+and **nothing is removed for being absent from the feed**. Absence usually
+means an entry rolled off, not that it was deleted, and dropping it pushes films
+under the page threshold and 404s their URLs. Real deletions are picked up by
+`backfill-diaries`.
 Entries stay newest-first, or the daily commit diff churns.
 
 **Film data** is `src/data/films.json`: `slug -> [title, year, tmdb, poster]`,
