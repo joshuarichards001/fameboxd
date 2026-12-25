@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-23T16:35:27.454Z",
+  "generatedAt": "2026-12-25T16:32:57.015Z",
   "entries": [
+    {"s":"ray-gunn","d":"2026-12-25","r":3.5,"l":1},
     {"s":"minions-monsters-2026","d":"2026-12-23","r":null,"l":1},
     {"s":"dune-part-three","d":"2026-12-16","r":4.5,"l":1},
     {"s":"avengers-doomsday","d":"2026-12-15","r":2.5},
@@ -10,7 +11,6 @@
     {"s":"the-thomas-crown-affair-1999","d":"2026-12-11","r":4,"l":1},
     {"s":"thor-ragnarok","d":"2026-12-09","r":3.5,"w":1,"l":1},
     {"s":"carol-2015","d":"2026-12-04","r":5,"l":1},
-    {"s":"doctor-strange-2016","d":"2026-12-04","r":3.5,"w":1,"l":1},
     {"s":"captain-america-civil-war","d":"2026-12-01","r":3},
     {"s":"the-further-mis-adventures-of-cliff-booth","d":"2026-11-29","r":null},
     {"s":"megamind","d":"2026-11-26","r":null,"w":1,"l":1},
