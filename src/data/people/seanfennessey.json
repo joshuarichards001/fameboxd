@@ -1,6 +1,10 @@
 {
-  "generatedAt": "2026-12-25T16:32:57.031Z",
+  "generatedAt": "2026-12-26T15:40:27.309Z",
   "entries": [
+    {"s":"the-shop-around-the-corner","d":"2026-12-25","r":5,"l":1},
+    {"s":"home-alone-2-lost-in-new-york","d":"2026-12-25","r":2.5,"w":1},
+    {"s":"jodorowskys-dune","d":"2026-12-25","r":3.5,"w":1},
+    {"s":"the-muppet-christmas-carol","d":"2026-12-25","r":4,"w":1,"l":1},
     {"s":"paint-your-wagon","d":"2026-12-24","r":null},
     {"s":"the-good-the-bad-and-the-ugly","d":"2026-12-24","r":5,"w":1,"l":1},
     {"s":"miller-night-football","d":"2026-12-23","r":null},
