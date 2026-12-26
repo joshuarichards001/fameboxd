@@ -6,8 +6,8 @@
 // outage can't break deploys.
 //
 // The feed returns the ~50 most recently logged entries, so each diary is
-// merged rather than overwritten: entries older than the feed's window are
-// kept, entries inside it are replaced wholesale (so deletions propagate).
+// merged rather than overwritten: the feed adds and updates entries, and
+// nothing is removed for being absent from it (see mergeEntries).
 //
 // Diary files are normalized — film facts live once in films.json, entries
 // one per line — see PersonDiaryFile in src/functions/activity.ts. Merging
@@ -140,18 +140,26 @@ export function parseDiary(xml) {
 const byWatchedDateDesc = (a, b) =>
 	(b.watchedDate ?? "").localeCompare(a.watchedDate ?? "");
 
-// The feed is authoritative for the date range it covers; anything older is
-// history we'd otherwise lose, since it has rolled off the 50-entry window.
+// Adds the feed to the diary, never subtracts from it. The feed holds the most
+// recently *logged* entries, and watched dates don't follow that order, so an
+// entry missing from it has usually just rolled off the end. Treating absence
+// as deletion let one backdated log erase months of history, which dropped
+// films below the page threshold and 404'd their URLs. Real deletions are
+// picked up by backfill-diaries.mjs, which reads the whole diary.
+//
+// An entry is matched on film and date; the feed's copies win, so edited
+// ratings still land. Repeat logs on one day are kept up to the larger count.
 export function mergeEntries(fresh, previous) {
-	if (fresh.length === 0) return previous;
-	const sorted = [...fresh].sort(byWatchedDateDesc);
-	const oldest = sorted.findLast((e) => e.watchedDate)?.watchedDate;
-	const dated = oldest
-		? [...sorted.filter((e) => e.watchedDate), ...previous.filter((e) => e.watchedDate && e.watchedDate < oldest)]
-		: previous.filter((e) => e.watchedDate);
-	const undated = new Map(previous.filter((e) => !e.watchedDate).map((e) => [e.slug, e]));
-	for (const e of sorted.filter((e) => !e.watchedDate)) undated.set(e.slug, e);
-	return [...dated, ...undated.values()];
+	const key = (e) => `${e.slug}|${e.watchedDate ?? ""}`;
+	const covered = new Map();
+	for (const e of fresh) covered.set(key(e), (covered.get(key(e)) ?? 0) + 1);
+	const kept = previous.filter((e) => {
+		const left = covered.get(key(e)) ?? 0;
+		if (left > 0) covered.set(key(e), left - 1);
+		return left === 0;
+	});
+	// Stable: on a shared date the feed's entries stay ahead of older ones.
+	return [...fresh, ...kept].sort(byWatchedDateDesc);
 }
 
 async function main() {
