@@ -1,6 +1,9 @@
 {
-  "generatedAt": "2026-12-26T15:40:27.240Z",
+  "generatedAt": "2026-12-27T16:07:56.760Z",
   "entries": [
+    {"s":"double-take-1997","d":"2026-12-26","r":2},
+    {"s":"the-barbarians-1987","d":"2026-12-26","r":3},
+    {"s":"trouble-in-paradise","d":"2026-12-26","r":4.5,"w":1},
     {"s":"trading-places","d":"2026-12-25","r":4.5,"w":1,"l":1},
     {"s":"black-christmas-2006","d":"2026-12-25","r":4,"w":1},
     {"s":"the-night-before-2015","d":"2026-12-25","r":3,"w":1},
