@@ -1,6 +1,8 @@
 {
-  "generatedAt": "2026-12-28T19:59:17.292Z",
+  "generatedAt": "2026-12-29T17:13:36.139Z",
   "entries": [
+    {"s":"tuner","d":"2026-12-28","r":3.5,"l":1},
+    {"s":"dirty-harry","d":"2026-12-28","r":3.5},
     {"s":"love-the-coopers","d":"2026-12-27","r":null},
     {"s":"ray-gunn","d":"2026-12-27","r":3},
     {"s":"good-will-hunting","d":"2026-12-26","r":5,"w":1,"l":1},
