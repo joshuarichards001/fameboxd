@@ -1,6 +1,9 @@
 {
-  "generatedAt": "2026-12-28T19:59:17.273Z",
+  "generatedAt": "2026-12-30T16:58:31.042Z",
   "entries": [
+    {"s":"a-muppet-family-christmas","d":"2026-12-29","r":null,"l":1},
+    {"s":"a-charlie-brown-christmas","d":"2026-12-29","r":null,"w":1,"l":1},
+    {"s":"pee-wees-playhouse-christmas-special","d":"2026-12-29","r":null,"w":1,"l":1},
     {"s":"the-further-mis-adventures-of-cliff-booth","d":"2026-12-27","r":null},
     {"s":"elves","d":"2026-12-25","r":null},
     {"s":"silent-night-deadly-night","d":"2026-12-25","r":5,"w":1,"l":1},
